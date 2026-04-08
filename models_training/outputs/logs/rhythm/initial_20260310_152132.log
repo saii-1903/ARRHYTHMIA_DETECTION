@@ -1,0 +1,37 @@
+
+Session started: 2026-03-10 15:21:32
+task=rhythm  mode=initial  epochs=30  batch=32  lr=0.0005
+
+=================================================================
+  INITIAL TRAINING  |  task=RHYTHM  epochs=30
+=================================================================
+
+[Dataset] task=rhythm  filter=all
+[Dataset] Fetching segments from DB...
+[Dataset] Fetched 30158 segments
+[Dataset] 26176 windows extracted
+          skipped: null=0 short=0 no_label=3982
+          sources: {'cardiologist': 120, 'imported': 26056}
+[Split] 17504 train recordings -> 22539 windows  |  3090 val recordings -> 3637 windows
+
+Class distribution (train windows):
+  00  Sinus Rhythm                               17647
+  01  Supraventricular Tachycardia                  25
+  02  Atrial Fibrillation                          794
+  03  Atrial Flutter                                52
+  04  Junctional Rhythm                              0
+  05  Idioventricular Rhythm                         0
+  06  Ventricular Tachycardia                        0
+  07  Ventricular Fibrillation                       0
+  08  1st Degree AV Block                          406
+  09  2nd Degree AV Block Type 1                     8
+  10  2nd Degree AV Block Type 2                     0
+  11  3rd Degree AV Block                            9
+  12  Bundle Branch Block                         2984
+  13  Artifact                                       0
+  14  PSVT                                           0
+  15  Pause                                          0
+  16  Other Arrhythmia                             614
+
+Device=cpu  Batch=32  Train_windows=22539  Val_windows=3637
+

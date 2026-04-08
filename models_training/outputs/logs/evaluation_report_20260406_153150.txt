@@ -1,0 +1,147 @@
+
+====================================================================================================
+MODEL PERFORMANCE EVALUATION - DETAILED REPORT
+====================================================================================================
+Evaluation Date: 2026-04-06 15:31:50
+Total Samples: 25563
+Number of Classes: 13
+
+Overall Accuracy: 0.6015 (60.15%)
+
+====================================================================================================
+PER-CLASS PERFORMANCE METRICS
+====================================================================================================
+Class Name                               | Sens     | Spec     | Prec     | F1       | Support 
+----------------------------------------------------------------------------------------------------
+Sinus Rhythm                             | 0.5815   | 0.8665   | 0.9402   | 0.7186   | 20020   
+Atrial Fibrillation                      | 0.9784   | 0.9218   | 0.3197   | 0.4819   | 925     
+Atrial Flutter                           | 0.9344   | 0.9974   | 0.4634   | 0.6196   | 61      
+Junctional Rhythm                        | 0.0000   | 1.0000   | 0.0000   | 0.0000   | 0       
+Idioventricular Rhythm                   | 0.0000   | 1.0000   | 0.0000   | 0.0000   | 0       
+Ventricular Fibrillation                 | 0.0000   | 1.0000   | 0.0000   | 0.0000   | 0       
+1st Degree AV Block                      | 0.7055   | 0.9424   | 0.2944   | 0.4154   | 842     
+2nd Degree AV Block Type 1               | 0.9000   | 0.9996   | 0.4500   | 0.6000   | 10      
+2nd Degree AV Block Type 2               | 0.0000   | 1.0000   | 0.0000   | 0.0000   | 0       
+3rd Degree AV Block                      | 1.0000   | 0.9998   | 0.6667   | 0.8000   | 10      
+Bundle Branch Block                      | 0.5813   | 0.7920   | 0.3146   | 0.4082   | 3606    
+Artifact                                 | 0.7079   | 0.9431   | 0.0417   | 0.0787   | 89      
+Pause                                    | 0.0000   | 1.0000   | 0.0000   | 0.0000   | 0       
+----------------------------------------------------------------------------------------------------
+Macro Average                            | 0.4915   | 0.9587   | 0.2685   | 0.3171   | 25563   
+Weighted Average                         | 0.6015   | 0.8612   | 0.8037   | 0.6538   | 25563   
+====================================================================================================
+
+====================================================================================================
+DETAILED PER-CLASS BREAKDOWN
+====================================================================================================
+
+Sinus Rhythm:
+  Support: 20020 samples
+  True Positives (TP): 11641
+  True Negatives (TN): 4803
+  False Positives (FP): 740
+  False Negatives (FN): 8379
+  Sensitivity (Recall): 0.5815 - Ability to detect this arrhythmia
+  Specificity: 0.8665 - Ability to correctly identify non-cases
+  Precision: 0.9402 - Accuracy of positive predictions
+  F1-Score: 0.7186 - Harmonic mean of precision and recall
+
+Atrial Fibrillation:
+  Support: 925 samples
+  True Positives (TP): 905
+  True Negatives (TN): 22712
+  False Positives (FP): 1926
+  False Negatives (FN): 20
+  Sensitivity (Recall): 0.9784 - Ability to detect this arrhythmia
+  Specificity: 0.9218 - Ability to correctly identify non-cases
+  Precision: 0.3197 - Accuracy of positive predictions
+  F1-Score: 0.4819 - Harmonic mean of precision and recall
+
+Atrial Flutter:
+  Support: 61 samples
+  True Positives (TP): 57
+  True Negatives (TN): 25436
+  False Positives (FP): 66
+  False Negatives (FN): 4
+  Sensitivity (Recall): 0.9344 - Ability to detect this arrhythmia
+  Specificity: 0.9974 - Ability to correctly identify non-cases
+  Precision: 0.4634 - Accuracy of positive predictions
+  F1-Score: 0.6196 - Harmonic mean of precision and recall
+
+1st Degree AV Block:
+  Support: 842 samples
+  True Positives (TP): 594
+  True Negatives (TN): 23297
+  False Positives (FP): 1424
+  False Negatives (FN): 248
+  Sensitivity (Recall): 0.7055 - Ability to detect this arrhythmia
+  Specificity: 0.9424 - Ability to correctly identify non-cases
+  Precision: 0.2944 - Accuracy of positive predictions
+  F1-Score: 0.4154 - Harmonic mean of precision and recall
+
+2nd Degree AV Block Type 1:
+  Support: 10 samples
+  True Positives (TP): 9
+  True Negatives (TN): 25542
+  False Positives (FP): 11
+  False Negatives (FN): 1
+  Sensitivity (Recall): 0.9000 - Ability to detect this arrhythmia
+  Specificity: 0.9996 - Ability to correctly identify non-cases
+  Precision: 0.4500 - Accuracy of positive predictions
+  F1-Score: 0.6000 - Harmonic mean of precision and recall
+
+3rd Degree AV Block:
+  Support: 10 samples
+  True Positives (TP): 10
+  True Negatives (TN): 25548
+  False Positives (FP): 5
+  False Negatives (FN): 0
+  Sensitivity (Recall): 1.0000 - Ability to detect this arrhythmia
+  Specificity: 0.9998 - Ability to correctly identify non-cases
+  Precision: 0.6667 - Accuracy of positive predictions
+  F1-Score: 0.8000 - Harmonic mean of precision and recall
+
+Bundle Branch Block:
+  Support: 3606 samples
+  True Positives (TP): 2096
+  True Negatives (TN): 17390
+  False Positives (FP): 4567
+  False Negatives (FN): 1510
+  Sensitivity (Recall): 0.5813 - Ability to detect this arrhythmia
+  Specificity: 0.7920 - Ability to correctly identify non-cases
+  Precision: 0.3146 - Accuracy of positive predictions
+  F1-Score: 0.4082 - Harmonic mean of precision and recall
+
+Artifact:
+  Support: 89 samples
+  True Positives (TP): 63
+  True Negatives (TN): 24025
+  False Positives (FP): 1449
+  False Negatives (FN): 26
+  Sensitivity (Recall): 0.7079 - Ability to detect this arrhythmia
+  Specificity: 0.9431 - Ability to correctly identify non-cases
+  Precision: 0.0417 - Accuracy of positive predictions
+  F1-Score: 0.0787 - Harmonic mean of precision and recall
+
+====================================================================================================
+
+CONFUSION MATRIX
+====================================================================================================
+Rows = True Labels, Columns = Predicted Labels
+
+True \ Pred              0     1     2     3     4     5     6     7     8     9    10    11    12
+0   Sinus Rhythm     11641  1405    50     0     0     0  1137     6     0     5  4513  1263     0
+1   Atrial Fibrillation     4   905     3     0     0     0     4     2     0     0     3     4     0
+2   Atrial Flutter       0     3    57     0     0     0     0     0     0     0     1     0     0
+3   Junctional Rhythm     0     0     0     0     0     0     0     0     0     0     0     0     0
+4   Idioventricular Rhythm     0     0     0     0     0     0     0     0     0     0     0     0     0
+5   Ventricular Fibrillation     0     0     0     0     0     0     0     0     0     0     0     0     0
+6   1st Degree AV Block    86    37     0     0     0     0   594     2     0     0    43    80     0
+7   2nd Degree AV Block Type 1     0     1     0     0     0     0     0     9     0     0     0     0     0
+8   2nd Degree AV Block Type 2     0     0     0     0     0     0     0     0     0     0     0     0     0
+9   3rd Degree AV Block     0     0     0     0     0     0     0     0     0    10     0     0     0
+10  Bundle Branch Block   632   479    13     0     0     0   283     1     0     0  2096   102     0
+11  Artifact            18     1     0     0     0     0     0     0     0     0     7    63     0
+12  Pause                0     0     0     0     0     0     0     0     0     0     0     0     0
+
+====================================================================================================

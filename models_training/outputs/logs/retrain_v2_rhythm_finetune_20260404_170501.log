@@ -1,0 +1,10 @@
+[retrain_v2] 2026-04-04T17:05:01.662795
+[retrain_v2] task=rhythm  mode=finetune  epochs=10  batch=32  lr=0.0005  bootstrap_v1=False
+[retrain_v2] Log: C:\Users\admin\Documents\porject\Project_Submission_Clean\models_training\outputs\logs\retrain_v2_rhythm_finetune_20260404_170501.log
+[retrain_v2] Features: 13 dimensions
+
+=================================================================
+  V2 FINE-TUNE  |  task=RHYTHM  epochs=10
+=================================================================
+[ERROR] No v2 checkpoint at C:\Users\admin\Documents\porject\Project_Submission_Clean\models_training\outputs\checkpoints\best_model_rhythm_v2.pth
+        Run --mode initial first.

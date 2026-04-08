@@ -1,0 +1,33 @@
+
+Session started: 2026-03-09 10:14:06
+task=rhythm  mode=finetune  epochs=1  batch=32  lr=0.0005
+
+=================================================================
+  FINE-TUNE  |  task=RHYTHM  epochs=1
+=================================================================
+
+[Dataset] task=rhythm  filter=cardiologist
+[Dataset] Fetching segments from DB...
+[Dataset] Fetched 30439 segments
+[Dataset] 24 windows extracted
+          skipped: null=0 short=0 no_label=0
+          sources: {'cardiologist': 24}
+[Split] 1 train recordings -> 24 windows  |  0 val recordings -> 0 windows
+
+Cardiologist event distribution (rhythm):
+  01  Atrial Fibrillation                           22
+
+Loaded checkpoint - prev bal_acc=0.0667  device=cpu
+
+-- Phase 1: Classifier head only (1 epochs) -------------
+   Trainable: 9,487 / 363,535 params
+  P1 ep 01  loss=0.0000 acc=1.000  val bal_acc=0.067
+
+-- Phase 2: Full model fine-tune (0 epochs) -------------
+   Trainable: 363,535 / 363,535 params
+
+--  Fine-tune did NOT improve.  prev=0.0667  best_this_run=0.0667
+   Checkpoint NOT replaced - existing model preserved.
+
+[DB] Marking cardiologist segments as used_for_training-
+[DB] Marked 35 segments as used_for_training=TRUE

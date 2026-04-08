@@ -1,0 +1,207 @@
+
+Session started: 2026-04-01 11:15:20
+task=ectopy  mode=finetune  epochs=10  batch=32  lr=0.0005
+
+=================================================================
+  FINE-TUNE  |  task=ECTOPY  epochs=10
+=================================================================
+
+[Dataset] task=ectopy  filter=cardiologist
+[Dataset] Fetching segments from DB...
+[Dataset] Fetched 30158 segments
+[Dataset] 557 windows extracted
+          skipped: null=0 short=0 no_label=0
+          sources: {'cardiologist': 557}
+          class distribution:
+            0: None = 0
+            1: PVC = 517
+            2: PAC = 40
+[Split] 5 train recordings -> 555 windows  |  1 val recordings -> 2 windows
+
+Cardiologist event distribution (ectopy):
+  01  PVC                                          517
+  02  PAC                                           38
+
+Loaded checkpoint - prev bal_acc=0.5820  device=cpu
+
+-- Phase 1: Classifier head only (5 epochs) -------------
+   Trainable: 8,707 / 362,755 params
+
+  Confusion Matrix (rows=true, cols=pred):
+                            PAC
+                   PAC        2
+
+              precision    recall  f1-score   support
+
+        None       0.00      0.00      0.00         0
+         PVC       0.00      0.00      0.00         0
+         PAC       1.00      1.00      1.00         2
+
+    accuracy                           1.00         2
+   macro avg       0.33      0.33      0.33         2
+weighted avg       1.00      1.00      1.00         2
+
+  P1 ep 01  loss=0.0000 acc=1.000  val bal_acc=0.333
+  - Saved (micro-perfect) bal_acc=0.3333  (prev=0.5820)
+
+  Confusion Matrix (rows=true, cols=pred):
+                            PAC
+                   PAC        2
+
+              precision    recall  f1-score   support
+
+        None       0.00      0.00      0.00         0
+         PVC       0.00      0.00      0.00         0
+         PAC       1.00      1.00      1.00         2
+
+    accuracy                           1.00         2
+   macro avg       0.33      0.33      0.33         2
+weighted avg       1.00      1.00      1.00         2
+
+  P1 ep 02  loss=0.0000 acc=1.000  val bal_acc=0.333
+  - Saved (micro-perfect) bal_acc=0.3333  (prev=0.5820)
+
+  Confusion Matrix (rows=true, cols=pred):
+                            PAC
+                   PAC        2
+
+              precision    recall  f1-score   support
+
+        None       0.00      0.00      0.00         0
+         PVC       0.00      0.00      0.00         0
+         PAC       1.00      1.00      1.00         2
+
+    accuracy                           1.00         2
+   macro avg       0.33      0.33      0.33         2
+weighted avg       1.00      1.00      1.00         2
+
+  P1 ep 03  loss=0.0000 acc=1.000  val bal_acc=0.333
+  - Saved (micro-perfect) bal_acc=0.3333  (prev=0.5820)
+
+  Confusion Matrix (rows=true, cols=pred):
+                            PAC
+                   PAC        2
+
+              precision    recall  f1-score   support
+
+        None       0.00      0.00      0.00         0
+         PVC       0.00      0.00      0.00         0
+         PAC       1.00      1.00      1.00         2
+
+    accuracy                           1.00         2
+   macro avg       0.33      0.33      0.33         2
+weighted avg       1.00      1.00      1.00         2
+
+  P1 ep 04  loss=0.0000 acc=1.000  val bal_acc=0.333
+  - Saved (micro-perfect) bal_acc=0.3333  (prev=0.5820)
+
+  Confusion Matrix (rows=true, cols=pred):
+                            PAC
+                   PAC        2
+
+              precision    recall  f1-score   support
+
+        None       0.00      0.00      0.00         0
+         PVC       0.00      0.00      0.00         0
+         PAC       1.00      1.00      1.00         2
+
+    accuracy                           1.00         2
+   macro avg       0.33      0.33      0.33         2
+weighted avg       1.00      1.00      1.00         2
+
+  P1 ep 05  loss=0.0000 acc=1.000  val bal_acc=0.333
+  - Saved (micro-perfect) bal_acc=0.3333  (prev=0.5820)
+
+-- Phase 2: Full model fine-tune (5 epochs) -------------
+   Trainable: 362,755 / 362,755 params
+
+  Confusion Matrix (rows=true, cols=pred):
+                            PAC
+                   PAC        2
+
+              precision    recall  f1-score   support
+
+        None       0.00      0.00      0.00         0
+         PVC       0.00      0.00      0.00         0
+         PAC       1.00      1.00      1.00         2
+
+    accuracy                           1.00         2
+   macro avg       0.33      0.33      0.33         2
+weighted avg       1.00      1.00      1.00         2
+
+  P2 ep 01  loss=0.0000 acc=1.000  val bal_acc=0.333
+  - Saved (micro-perfect) bal_acc=0.3333  (prev=0.5820)
+
+  Confusion Matrix (rows=true, cols=pred):
+                            PAC
+                   PAC        2
+
+              precision    recall  f1-score   support
+
+        None       0.00      0.00      0.00         0
+         PVC       0.00      0.00      0.00         0
+         PAC       1.00      1.00      1.00         2
+
+    accuracy                           1.00         2
+   macro avg       0.33      0.33      0.33         2
+weighted avg       1.00      1.00      1.00         2
+
+  P2 ep 02  loss=0.0000 acc=1.000  val bal_acc=0.333
+  - Saved (micro-perfect) bal_acc=0.3333  (prev=0.5820)
+
+  Confusion Matrix (rows=true, cols=pred):
+                            PAC
+                   PAC        2
+
+              precision    recall  f1-score   support
+
+        None       0.00      0.00      0.00         0
+         PVC       0.00      0.00      0.00         0
+         PAC       1.00      1.00      1.00         2
+
+    accuracy                           1.00         2
+   macro avg       0.33      0.33      0.33         2
+weighted avg       1.00      1.00      1.00         2
+
+  P2 ep 03  loss=0.0000 acc=1.000  val bal_acc=0.333
+  - Saved (micro-perfect) bal_acc=0.3333  (prev=0.5820)
+
+  Confusion Matrix (rows=true, cols=pred):
+                            PAC
+                   PAC        2
+
+              precision    recall  f1-score   support
+
+        None       0.00      0.00      0.00         0
+         PVC       0.00      0.00      0.00         0
+         PAC       1.00      1.00      1.00         2
+
+    accuracy                           1.00         2
+   macro avg       0.33      0.33      0.33         2
+weighted avg       1.00      1.00      1.00         2
+
+  P2 ep 04  loss=0.0000 acc=1.000  val bal_acc=0.333
+  - Saved (micro-perfect) bal_acc=0.3333  (prev=0.5820)
+
+  Confusion Matrix (rows=true, cols=pred):
+                            PAC
+                   PAC        2
+
+              precision    recall  f1-score   support
+
+        None       0.00      0.00      0.00         0
+         PVC       0.00      0.00      0.00         0
+         PAC       1.00      1.00      1.00         2
+
+    accuracy                           1.00         2
+   macro avg       0.33      0.33      0.33         2
+weighted avg       1.00      1.00      1.00         2
+
+  P2 ep 05  loss=0.0000 acc=1.000  val bal_acc=0.333
+  - Saved (micro-perfect) bal_acc=0.3333  (prev=0.5820)
+
+--  Fine-tune did NOT improve.  prev=0.5820  best_this_run=0.3333
+   Checkpoint NOT replaced - existing model preserved.
+
+[DB] Marking cardiologist segments as used_for_training-
+[DB] Marked 898 segments as used_for_training=TRUE

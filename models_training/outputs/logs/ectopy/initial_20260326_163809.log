@@ -1,0 +1,604 @@
+  
+Session started: 2026-03-26 16:38:09
+task=ectopy  mode=initial  epochs=30  batch=32  lr=0.0005
+
+=================================================================
+  INITIAL TRAINING  |  task=ECTOPY  epochs=30
+=================================================================
+
+[Dataset] task=ectopy  filter=all
+[Dataset] Fetching segments from DB...
+[Dataset] Fetched 30158 segments
+[Dataset] Added 10932 Normal/None samples for ectopy balance (from 26183 candidates, capped to 10932 ectopy samples)
+[Dataset] 21864 windows extracted
+          skipped: null=0 short=0 no_label=0
+          sources: {'cardiologist': 866, 'imported': 10379, 'trusted_source': 10619}
+          class distribution:
+            0: None = 10932
+            1: PVC = 7963
+            2: PAC = 2969
+            3: Run = 0
+[Split] 8133 train recordings -> 17247 windows  |  1436 val recordings -> 4617 windows
+
+Class distribution (train windows):
+  00  None                                        9556
+  01  PVC                                         6170
+  02  PAC                                         1521
+  03  Run                                            0
+
+Device=cpu  Batch=32  Train_windows=17247  Val_windows=4617
+
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None      986       39      351
+                   PVC       51     1688       54
+                   PAC      202       24     1222
+
+              precision    recall  f1-score   support
+
+        None       0.80      0.72      0.75      1376
+         PVC       0.96      0.94      0.95      1793
+         PAC       0.75      0.84      0.79      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.84      4617
+   macro avg       0.63      0.63      0.63      4617
+weighted avg       0.85      0.84      0.84      4617
+
+Ep 01/30  train loss=0.1024 acc=0.865  val loss=0.1119 bal_acc=0.625
+  - Saved  bal_acc=0.6255
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1105       10      261
+                   PVC       74     1640       79
+                   PAC      311       40     1097
+
+              precision    recall  f1-score   support
+
+        None       0.74      0.80      0.77      1376
+         PVC       0.97      0.91      0.94      1793
+         PAC       0.76      0.76      0.76      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.83      4617
+   macro avg       0.62      0.62      0.62      4617
+weighted avg       0.84      0.83      0.83      4617
+
+Ep 02/30  train loss=0.0634 acc=0.901  val loss=0.1983 bal_acc=0.619
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1036       95      245
+                   PVC       14     1603      176
+                   PAC      225       24     1199
+
+              precision    recall  f1-score   support
+
+        None       0.81      0.75      0.78      1376
+         PVC       0.93      0.89      0.91      1793
+         PAC       0.74      0.83      0.78      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.83      4617
+   macro avg       0.62      0.62      0.62      4617
+weighted avg       0.84      0.83      0.83      4617
+
+Ep 03/30  train loss=0.0529 acc=0.915  val loss=0.1281 bal_acc=0.619
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None      534       39      803
+                   PVC        9     1755       29
+                   PAC       75       44     1329
+
+              precision    recall  f1-score   support
+
+        None       0.86      0.39      0.54      1376
+         PVC       0.95      0.98      0.97      1793
+         PAC       0.61      0.92      0.74      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.78      4617
+   macro avg       0.61      0.57      0.56      4617
+weighted avg       0.82      0.78      0.77      4617
+
+Ep 04/30  train loss=0.0459 acc=0.922  val loss=0.1223 bal_acc=0.571
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None      487       34      855
+                   PVC       11     1720       62
+                   PAC      265       69     1114
+
+              precision    recall  f1-score   support
+
+        None       0.64      0.35      0.46      1376
+         PVC       0.94      0.96      0.95      1793
+         PAC       0.55      0.77      0.64      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.72      4617
+   macro avg       0.53      0.52      0.51      4617
+weighted avg       0.73      0.72      0.71      4617
+
+Ep 05/30  train loss=0.0413 acc=0.927  val loss=0.2160 bal_acc=0.521
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None      679       42      655
+                   PVC        9     1718       66
+                   PAC      345       22     1081
+
+              precision    recall  f1-score   support
+
+        None       0.66      0.49      0.56      1376
+         PVC       0.96      0.96      0.96      1793
+         PAC       0.60      0.75      0.67      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.75      4617
+   macro avg       0.56      0.55      0.55      4617
+weighted avg       0.76      0.75      0.75      4617
+
+Ep 06/30  train loss=0.0365 acc=0.932  val loss=0.2888 bal_acc=0.550
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1163       34      179
+                   PVC       16     1750       27
+                   PAC      218      401      829
+
+              precision    recall  f1-score   support
+
+        None       0.83      0.85      0.84      1376
+         PVC       0.80      0.98      0.88      1793
+         PAC       0.80      0.57      0.67      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.81      4617
+   macro avg       0.61      0.60      0.60      4617
+weighted avg       0.81      0.81      0.80      4617
+
+Ep 07/30  train loss=0.0254 acc=0.949  val loss=0.4523 bal_acc=0.598
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1269       50       57
+                   PVC       13     1770       10
+                   PAC      223      170     1055
+
+              precision    recall  f1-score   support
+
+        None       0.84      0.92      0.88      1376
+         PVC       0.89      0.99      0.94      1793
+         PAC       0.94      0.73      0.82      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.89      4617
+   macro avg       0.67      0.66      0.66      4617
+weighted avg       0.89      0.89      0.88      4617
+
+Ep 08/30  train loss=0.0214 acc=0.956  val loss=0.3698 bal_acc=0.660
+  - Saved  bal_acc=0.6595
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None      889       36      451
+                   PVC       11     1758       24
+                   PAC      168      150     1130
+
+              precision    recall  f1-score   support
+
+        None       0.83      0.65      0.73      1376
+         PVC       0.90      0.98      0.94      1793
+         PAC       0.70      0.78      0.74      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.82      4617
+   macro avg       0.61      0.60      0.60      4617
+weighted avg       0.82      0.82      0.81      4617
+
+Ep 09/30  train loss=0.0201 acc=0.962  val loss=0.2654 bal_acc=0.602
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None      950       27      399
+                   PVC       25     1722       46
+                   PAC      389      296      763
+
+              precision    recall  f1-score   support
+
+        None       0.70      0.69      0.69      1376
+         PVC       0.84      0.96      0.90      1793
+         PAC       0.63      0.53      0.57      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.74      4617
+   macro avg       0.54      0.54      0.54      4617
+weighted avg       0.73      0.74      0.74      4617
+
+Ep 10/30  train loss=0.0172 acc=0.968  val loss=0.7247 bal_acc=0.544
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1219       32      125
+                   PVC       18     1747       28
+                   PAC      189      445      814
+
+              precision    recall  f1-score   support
+
+        None       0.85      0.89      0.87      1376
+         PVC       0.79      0.97      0.87      1793
+         PAC       0.84      0.56      0.67      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.82      4617
+   macro avg       0.62      0.61      0.60      4617
+weighted avg       0.82      0.82      0.81      4617
+
+Ep 11/30  train loss=0.0156 acc=0.971  val loss=0.5280 bal_acc=0.606
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1296       32       48
+                   PVC       16     1763       14
+                   PAC      310      732      406
+
+              precision    recall  f1-score   support
+
+        None       0.80      0.94      0.86      1376
+         PVC       0.70      0.98      0.82      1793
+         PAC       0.87      0.28      0.42      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.75      4617
+   macro avg       0.59      0.55      0.53      4617
+weighted avg       0.78      0.75      0.71      4617
+
+Ep 12/30  train loss=0.0109 acc=0.981  val loss=1.2227 bal_acc=0.551
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1319       31       26
+                   PVC       16     1760       17
+                   PAC      249      831      368
+
+              precision    recall  f1-score   support
+
+        None       0.83      0.96      0.89      1376
+         PVC       0.67      0.98      0.80      1793
+         PAC       0.90      0.25      0.40      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.75      4617
+   macro avg       0.60      0.55      0.52      4617
+weighted avg       0.79      0.75      0.70      4617
+
+Ep 13/30  train loss=0.0086 acc=0.985  val loss=1.3285 bal_acc=0.549
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1284       33       59
+                   PVC       13     1761       19
+                   PAC      295      462      691
+
+              precision    recall  f1-score   support
+
+        None       0.81      0.93      0.87      1376
+         PVC       0.78      0.98      0.87      1793
+         PAC       0.90      0.48      0.62      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.81      4617
+   macro avg       0.62      0.60      0.59      4617
+weighted avg       0.83      0.81      0.79      4617
+
+Ep 14/30  train loss=0.0082 acc=0.986  val loss=0.8027 bal_acc=0.598
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1276       27       73
+                   PVC       25     1754       14
+                   PAC      270      617      561
+
+              precision    recall  f1-score   support
+
+        None       0.81      0.93      0.87      1376
+         PVC       0.73      0.98      0.84      1793
+         PAC       0.87      0.39      0.54      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.78      4617
+   macro avg       0.60      0.57      0.56      4617
+weighted avg       0.80      0.78      0.75      4617
+
+Ep 15/30  train loss=0.0073 acc=0.988  val loss=1.0439 bal_acc=0.573
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1298       32       46
+                   PVC       14     1761       18
+                   PAC      296      522      630
+
+              precision    recall  f1-score   support
+
+        None       0.81      0.94      0.87      1376
+         PVC       0.76      0.98      0.86      1793
+         PAC       0.91      0.44      0.59      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.80      4617
+   macro avg       0.62      0.59      0.58      4617
+weighted avg       0.82      0.80      0.78      4617
+
+Ep 16/30  train loss=0.0064 acc=0.989  val loss=1.0142 bal_acc=0.590
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1312       46       18
+                   PVC       12     1769       12
+                   PAC      193      875      380
+
+              precision    recall  f1-score   support
+
+        None       0.86      0.95      0.91      1376
+         PVC       0.66      0.99      0.79      1793
+         PAC       0.93      0.26      0.41      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.75      4617
+   macro avg       0.61      0.55      0.53      4617
+weighted avg       0.80      0.75      0.71      4617
+
+Ep 17/30  train loss=0.0044 acc=0.993  val loss=1.4591 bal_acc=0.551
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1297       37       42
+                   PVC       16     1754       23
+                   PAC      219      756      473
+
+              precision    recall  f1-score   support
+
+        None       0.85      0.94      0.89      1376
+         PVC       0.69      0.98      0.81      1793
+         PAC       0.88      0.33      0.48      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.76      4617
+   macro avg       0.60      0.56      0.54      4617
+weighted avg       0.80      0.76      0.73      4617
+
+Ep 18/30  train loss=0.0038 acc=0.993  val loss=1.3700 bal_acc=0.562
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1306       32       38
+                   PVC       14     1769       10
+                   PAC      242      713      493
+
+              precision    recall  f1-score   support
+
+        None       0.84      0.95      0.89      1376
+         PVC       0.70      0.99      0.82      1793
+         PAC       0.91      0.34      0.50      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.77      4617
+   macro avg       0.61      0.57      0.55      4617
+weighted avg       0.81      0.77      0.74      4617
+
+Ep 19/30  train loss=0.0032 acc=0.994  val loss=1.2724 bal_acc=0.569
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1314       37       25
+                   PVC       18     1745       30
+                   PAC      141      762      545
+
+              precision    recall  f1-score   support
+
+        None       0.89      0.95      0.92      1376
+         PVC       0.69      0.97      0.80      1793
+         PAC       0.91      0.38      0.53      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.78      4617
+   macro avg       0.62      0.58      0.56      4617
+weighted avg       0.82      0.78      0.75      4617
+
+Ep 20/30  train loss=0.0034 acc=0.994  val loss=1.0528 bal_acc=0.576
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1316       37       23
+                   PVC       15     1754       24
+                   PAC      241      782      425
+
+              precision    recall  f1-score   support
+
+        None       0.84      0.96      0.89      1376
+         PVC       0.68      0.98      0.80      1793
+         PAC       0.90      0.29      0.44      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.76      4617
+   macro avg       0.60      0.56      0.53      4617
+weighted avg       0.80      0.76      0.72      4617
+
+Ep 21/30  train loss=0.0029 acc=0.995  val loss=1.3923 bal_acc=0.557
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1320       35       21
+                   PVC       15     1757       21
+                   PAC      231      647      570
+
+              precision    recall  f1-score   support
+
+        None       0.84      0.96      0.90      1376
+         PVC       0.72      0.98      0.83      1793
+         PAC       0.93      0.39      0.55      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.79      4617
+   macro avg       0.62      0.58      0.57      4617
+weighted avg       0.82      0.79      0.76      4617
+
+Ep 22/30  train loss=0.0025 acc=0.995  val loss=1.1215 bal_acc=0.583
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1322       35       19
+                   PVC       14     1754       25
+                   PAC      223      709      516
+
+              precision    recall  f1-score   support
+
+        None       0.85      0.96      0.90      1376
+         PVC       0.70      0.98      0.82      1793
+         PAC       0.92      0.36      0.51      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.78      4617
+   macro avg       0.62      0.57      0.56      4617
+weighted avg       0.81      0.78      0.75      4617
+
+Ep 23/30  train loss=0.0019 acc=0.996  val loss=1.3141 bal_acc=0.574
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1325       30       21
+                   PVC       15     1769        9
+                   PAC      236      783      429
+
+              precision    recall  f1-score   support
+
+        None       0.84      0.96      0.90      1376
+         PVC       0.69      0.99      0.81      1793
+         PAC       0.93      0.30      0.45      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.76      4617
+   macro avg       0.62      0.56      0.54      4617
+weighted avg       0.81      0.76      0.72      4617
+
+Ep 24/30  train loss=0.0022 acc=0.996  val loss=1.4841 bal_acc=0.561
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1325       33       18
+                   PVC       14     1762       17
+                   PAC      244      644      560
+
+              precision    recall  f1-score   support
+
+        None       0.84      0.96      0.90      1376
+         PVC       0.72      0.98      0.83      1793
+         PAC       0.94      0.39      0.55      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.79      4617
+   macro avg       0.63      0.58      0.57      4617
+weighted avg       0.83      0.79      0.76      4617
+
+Ep 25/30  train loss=0.0018 acc=0.996  val loss=1.2973 bal_acc=0.583
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1335       30       11
+                   PVC       16     1765       12
+                   PAC      282      614      552
+
+              precision    recall  f1-score   support
+
+        None       0.82      0.97      0.89      1376
+         PVC       0.73      0.98      0.84      1793
+         PAC       0.96      0.38      0.55      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.79      4617
+   macro avg       0.63      0.58      0.57      4617
+weighted avg       0.83      0.79      0.76      4617
+
+Ep 26/30  train loss=0.0017 acc=0.997  val loss=1.3149 bal_acc=0.584
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1337       29       10
+                   PVC       15     1768       10
+                   PAC      272      657      519
+
+              precision    recall  f1-score   support
+
+        None       0.82      0.97      0.89      1376
+         PVC       0.72      0.99      0.83      1793
+         PAC       0.96      0.36      0.52      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.78      4617
+   macro avg       0.63      0.58      0.56      4617
+weighted avg       0.83      0.78      0.75      4617
+
+Ep 27/30  train loss=0.0017 acc=0.996  val loss=1.3471 bal_acc=0.579
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1322       32       22
+                   PVC       14     1767       12
+                   PAC      237      758      453
+
+              precision    recall  f1-score   support
+
+        None       0.84      0.96      0.90      1376
+         PVC       0.69      0.99      0.81      1793
+         PAC       0.93      0.31      0.47      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.77      4617
+   macro avg       0.62      0.56      0.54      4617
+weighted avg       0.81      0.77      0.73      4617
+
+Ep 28/30  train loss=0.0015 acc=0.997  val loss=1.4645 bal_acc=0.565
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1328       32       16
+                   PVC       14     1767       12
+                   PAC      290      780      378
+
+              precision    recall  f1-score   support
+
+        None       0.81      0.97      0.88      1376
+         PVC       0.69      0.99      0.81      1793
+         PAC       0.93      0.26      0.41      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.75      4617
+   macro avg       0.61      0.55      0.52      4617
+weighted avg       0.80      0.75      0.70      4617
+
+Ep 29/30  train loss=0.0014 acc=0.997  val loss=1.6537 bal_acc=0.553
+
+  Confusion Matrix (rows=true, cols=pred):
+                           None      PVC      PAC
+                  None     1336       25       15
+                   PVC       17     1761       15
+                   PAC      278      638      532
+
+              precision    recall  f1-score   support
+
+        None       0.82      0.97      0.89      1376
+         PVC       0.73      0.98      0.84      1793
+         PAC       0.95      0.37      0.53      1448
+         Run       0.00      0.00      0.00         0
+
+    accuracy                           0.79      4617
+   macro avg       0.62      0.58      0.56      4617
+weighted avg       0.82      0.79      0.76      4617
+
+Ep 30/30  train loss=0.0012 acc=0.997  val loss=1.1306 bal_acc=0.580
+
+[DONE] Best balanced acc: 0.6595  |  Checkpoint: C:\Users\admin\Documents\porject\Project_Submission_Clean\models_training\outputs\checkpoints\best_model_ectopy.pth

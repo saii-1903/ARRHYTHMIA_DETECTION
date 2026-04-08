@@ -1,0 +1,13 @@
+[retrain_v2] 2026-04-06T09:38:09.555630
+[retrain_v2] task=rhythm  mode=initial  epochs=30  batch=32  lr=0.0005  bootstrap_v1=True
+[retrain_v2] Log: C:\Users\admin\Documents\porject\Project_Submission_Clean\models_training\outputs\logs\retrain_v2_rhythm_initial_20260406_093809.log
+[retrain_v2] Features: 13 dimensions
+
+=================================================================
+  V2 INITIAL TRAINING  |  task=RHYTHM  epochs=30
+  Features: 13 (mean_hr_bpm, hr_std_bpm, sdnn_ms, rmssd_ms, qrs_duration_ms...)
+=================================================================
+
+[DatasetV2] task=rhythm  filter=all
+[DatasetV2] Fetching segments from DB...
+[DatasetV2] Fetched 30158 segments

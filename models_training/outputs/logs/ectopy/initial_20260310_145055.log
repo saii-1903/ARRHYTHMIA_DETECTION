@@ -1,0 +1,28 @@
+
+Session started: 2026-03-10 14:50:55
+task=ectopy  mode=initial  epochs=1  batch=32  lr=0.0005
+
+=================================================================
+  INITIAL TRAINING  |  task=ECTOPY  epochs=1
+=================================================================
+
+[Dataset] task=ectopy  filter=all
+[Dataset] Fetching segments from DB...
+[Dataset] Fetched 30158 segments
+[Dataset] 10957 windows extracted
+          skipped: null=0 short=0 no_label=0
+          sources: {'imported': 10957}
+[Split] 863 train recordings -> 9158 windows  |  153 val recordings -> 1799 windows
+
+Class distribution (train windows):
+  00  None                                           0
+  01  PVC                                         6378
+  02  PAC                                         2780
+  03  Run                                            0
+
+Device=cpu  Batch=32  Train_windows=9158  Val_windows=1799
+
+Ep 01/1  train loss=0.0280 acc=0.916  val loss=0.0512 bal_acc=0.305
+  - Saved  bal_acc=0.3054
+
+[DONE] Best balanced acc: 0.3054  |  Checkpoint: C:\Users\admin\Documents\porject\Project_Submission_Clean\models_training\outputs\checkpoints\best_model_ectopy.pth

@@ -1,0 +1,13 @@
+[retrain_v2] 2026-04-04T17:09:33.561007
+[retrain_v2] task=ectopy  mode=initial  epochs=30  batch=32  lr=0.0005  bootstrap_v1=True
+[retrain_v2] Log: C:\Users\admin\Documents\porject\Project_Submission_Clean\models_training\outputs\logs\retrain_v2_ectopy_initial_20260404_170933.log
+[retrain_v2] Features: 13 dimensions
+
+=================================================================
+  V2 INITIAL TRAINING  |  task=ECTOPY  epochs=30
+  Features: 13 (mean_hr_bpm, hr_std_bpm, sdnn_ms, rmssd_ms, qrs_duration_ms...)
+=================================================================
+
+[DatasetV2] task=ectopy  filter=all
+[DatasetV2] Fetching segments from DB...
+[DatasetV2] Fetched 30158 segments

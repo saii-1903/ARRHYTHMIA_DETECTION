@@ -1,0 +1,74 @@
+
+Session started: 2026-03-10 17:32:09
+task=rhythm  mode=initial  epochs=30  batch=32  lr=0.0005
+
+=================================================================
+  INITIAL TRAINING  |  task=RHYTHM  epochs=30
+=================================================================
+
+[Dataset] task=rhythm  filter=all
+[Dataset] Fetching segments from DB...
+[Dataset] Fetched 30158 segments
+[Dataset] 26214 windows extracted
+          skipped: null=0 short=0 no_label=3982
+          sources: {'cardiologist': 351, 'imported': 25863}
+[Split] 17504 train recordings -> 22151 windows  |  3090 val recordings -> 4063 windows
+
+Class distribution (train windows):
+  00  Sinus Rhythm                               17122
+  01  Supraventricular Tachycardia                  25
+  02  Atrial Fibrillation                          789
+  03  Atrial Flutter                                53
+  04  Junctional Rhythm                              0
+  05  Idioventricular Rhythm                         0
+  06  Ventricular Tachycardia                        0
+  07  Ventricular Fibrillation                       0
+  08  1st Degree AV Block                          422
+  09  2nd Degree AV Block Type 1                     7
+  10  2nd Degree AV Block Type 2                     0
+  11  3rd Degree AV Block                           10
+  12  Bundle Branch Block                         2986
+  13  Artifact                                       0
+  14  PSVT                                           0
+  15  Pause                                          0
+  16  Other Arrhythmia                             737
+
+Device=cpu  Batch=32  Train_windows=22151  Val_windows=4063
+
+Ep 01/30  train loss=0.8931 acc=0.718  val loss=0.3356 bal_acc=0.241
+  - Saved  bal_acc=0.2411
+Ep 02/30  train loss=0.1318 acc=0.872  val loss=0.2274 bal_acc=0.262
+  - Saved  bal_acc=0.2617
+Ep 03/30  train loss=0.0859 acc=0.894  val loss=0.2818 bal_acc=0.264
+  - Saved  bal_acc=0.2645
+Ep 04/30  train loss=0.0682 acc=0.905  val loss=0.2344 bal_acc=0.296
+  - Saved  bal_acc=0.2956
+Ep 05/30  train loss=0.0557 acc=0.912  val loss=0.2576 bal_acc=0.268
+Ep 06/30  train loss=0.0463 acc=0.917  val loss=0.2679 bal_acc=0.265
+Ep 07/30  train loss=0.0427 acc=0.917  val loss=0.2672 bal_acc=0.277
+Ep 08/30  train loss=0.0204 acc=0.935  val loss=0.2740 bal_acc=0.235
+Ep 09/30  train loss=0.0244 acc=0.935  val loss=0.2921 bal_acc=0.241
+Ep 10/30  train loss=0.0186 acc=0.939  val loss=0.2953 bal_acc=0.242
+Ep 11/30  train loss=0.0156 acc=0.942  val loss=0.2555 bal_acc=0.311
+  - Saved  bal_acc=0.3106
+Ep 12/30  train loss=0.0167 acc=0.941  val loss=0.2830 bal_acc=0.294
+Ep 13/30  train loss=0.0100 acc=0.947  val loss=0.3041 bal_acc=0.273
+Ep 14/30  train loss=0.0086 acc=0.950  val loss=0.3105 bal_acc=0.269
+Ep 15/30  train loss=0.0114 acc=0.950  val loss=0.3081 bal_acc=0.241
+Ep 16/30  train loss=0.0086 acc=0.953  val loss=0.3268 bal_acc=0.260
+Ep 17/30  train loss=0.0094 acc=0.953  val loss=0.3508 bal_acc=0.236
+Ep 18/30  train loss=0.0063 acc=0.956  val loss=0.3325 bal_acc=0.257
+Ep 19/30  train loss=0.0058 acc=0.957  val loss=0.3237 bal_acc=0.257
+Ep 20/30  train loss=0.0061 acc=0.959  val loss=0.3498 bal_acc=0.252
+Ep 21/30  train loss=0.0054 acc=0.962  val loss=0.3410 bal_acc=0.283
+Ep 22/30  train loss=0.0051 acc=0.961  val loss=0.3564 bal_acc=0.250
+Ep 23/30  train loss=0.0049 acc=0.964  val loss=0.3459 bal_acc=0.282
+Ep 24/30  train loss=0.0049 acc=0.964  val loss=0.3654 bal_acc=0.247
+Ep 25/30  train loss=0.0048 acc=0.964  val loss=0.3819 bal_acc=0.244
+Ep 26/30  train loss=0.0042 acc=0.968  val loss=0.3634 bal_acc=0.236
+Ep 27/30  train loss=0.0042 acc=0.968  val loss=0.3716 bal_acc=0.248
+Ep 28/30  train loss=0.0042 acc=0.967  val loss=0.3676 bal_acc=0.246
+Ep 29/30  train loss=0.0045 acc=0.968  val loss=0.3690 bal_acc=0.246
+Ep 30/30  train loss=0.0040 acc=0.971  val loss=0.3733 bal_acc=0.250
+
+[DONE] Best balanced acc: 0.3106  |  Checkpoint: C:\Users\admin\Documents\porject\Project_Submission_Clean\models_training\outputs\checkpoints\best_model_rhythm.pth

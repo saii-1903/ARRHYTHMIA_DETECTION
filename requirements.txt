@@ -1,0 +1,14 @@
+flask
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch
+tqdm
+psycopg2-binary
+pyyaml
+wfdb
+confluent-kafka>=2.3.0
+pymongo>=4.6.0
+python-dotenv>=1.0.0

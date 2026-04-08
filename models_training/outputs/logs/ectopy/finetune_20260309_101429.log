@@ -1,0 +1,34 @@
+
+Session started: 2026-03-09 10:14:29
+task=ectopy  mode=finetune  epochs=1  batch=32  lr=0.0005
+
+=================================================================
+  FINE-TUNE  |  task=ECTOPY  epochs=1
+=================================================================
+
+[Dataset] task=ectopy  filter=cardiologist
+[Dataset] Fetching segments from DB...
+[Dataset] Fetched 30439 segments
+[Dataset] 39 windows extracted
+          skipped: null=0 short=0 no_label=0
+          sources: {'cardiologist': 39}
+[Split] 2 train recordings -> 36 windows  |  1 val recordings -> 3 windows
+
+Cardiologist event distribution (ectopy):
+  01  PVC                                            1
+  02  PAC                                           35
+
+Loaded checkpoint - prev bal_acc=0.3064  device=cpu
+
+-- Phase 1: Classifier head only (1 epochs) -------------
+   Trainable: 8,772 / 362,820 params
+  P1 ep 01  loss=0.4417 acc=0.600  val bal_acc=0.000
+
+-- Phase 2: Full model fine-tune (0 epochs) -------------
+   Trainable: 362,820 / 362,820 params
+
+--  Fine-tune did NOT improve.  prev=0.3064  best_this_run=0.3064
+   Checkpoint NOT replaced - existing model preserved.
+
+[DB] Marking cardiologist segments as used_for_training-
+[DB] Marked 35 segments as used_for_training=TRUE

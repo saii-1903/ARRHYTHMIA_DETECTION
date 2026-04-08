@@ -1,0 +1,41 @@
+
+Session started: 2026-03-10 13:16:59
+task=rhythm  mode=initial  epochs=1  batch=32  lr=0.0005
+
+=================================================================
+  INITIAL TRAINING  |  task=RHYTHM  epochs=1
+=================================================================
+
+[Dataset] task=rhythm  filter=all
+[Dataset] Fetching segments from DB...
+[Dataset] Fetched 30158 segments
+[Dataset] 26174 windows extracted
+          skipped: null=0 short=0 no_label=3984
+          sources: {'imported': 26174}
+[Split] 17504 train recordings -> 21812 windows  |  3090 val recordings -> 4362 windows
+
+Class distribution (train windows):
+  00  Sinus Rhythm                               16941
+  01  Supraventricular Tachycardia                  21
+  02  Atrial Fibrillation                          794
+  03  Atrial Flutter                                51
+  04  Junctional Rhythm                              0
+  05  Idioventricular Rhythm                         0
+  06  Ventricular Tachycardia                        0
+  07  Ventricular Fibrillation                       0
+  08  1st Degree AV Block                          407
+  09  2nd Degree AV Block Type 1                     8
+  10  2nd Degree AV Block Type 2                     0
+  11  3rd Degree AV Block                            9
+  12  Bundle Branch Block                         3012
+  13  Artifact                                       0
+  14  PSVT                                           0
+  15  Pause                                          0
+  16  Other Arrhythmia                             569
+
+Device=cpu  Batch=32  Train_windows=21812  Val_windows=4362
+
+Ep 01/1  train loss=0.8878 acc=0.712  val loss=0.3064 bal_acc=0.255
+  - Saved  bal_acc=0.2546
+
+[DONE] Best balanced acc: 0.2546  |  Checkpoint: C:\Users\admin\Documents\porject\Project_Submission_Clean\models_training\outputs\checkpoints\best_model_rhythm.pth

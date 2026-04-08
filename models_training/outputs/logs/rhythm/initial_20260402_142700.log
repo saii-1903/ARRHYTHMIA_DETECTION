@@ -1,0 +1,1041 @@
+
+Session started: 2026-04-02 14:27:00
+task=rhythm  mode=initial  epochs=30  batch=32  lr=0.0005
+
+=================================================================
+  INITIAL TRAINING  |  task=RHYTHM  epochs=30
+=================================================================
+
+[Dataset] task=rhythm  filter=all
+[Dataset] Fetching segments from DB...
+[Dataset] Fetched 30158 segments
+[Dataset] 25967 windows extracted
+          skipped: null=0 short=0 no_label=4724
+          sources: {'cardiologist': 1544, 'imported': 24423}
+          class distribution:
+            0: Sinus Rhythm = 20686
+            1: Atrial Fibrillation = 926
+            2: Atrial Flutter = 61
+            3: Junctional Rhythm = 0
+            4: Idioventricular Rhythm = 0
+            5: Ventricular Fibrillation = 0
+            6: 1st Degree AV Block = 475
+            7: 2nd Degree AV Block Type 1 = 10
+            8: 2nd Degree AV Block Type 2 = 0
+            9: 3rd Degree AV Block = 10
+            10: Bundle Branch Block = 3539
+            11: Artifact = 260
+            12: Pause = 0
+[Split] 17233 train recordings -> 22112 windows  |  3042 val recordings -> 3855 windows
+
+Class distribution (train windows):
+  00  Sinus Rhythm                               17557
+  01  Atrial Fibrillation                          786
+  02  Atrial Flutter                                53
+  03  Junctional Rhythm                              0
+  04  Idioventricular Rhythm                         0
+  05  Ventricular Fibrillation                       0
+  06  1st Degree AV Block                          402
+  07  2nd Degree AV Block Type 1                     9
+  08  2nd Degree AV Block Type 2                     0
+  09  3rd Degree AV Block                            8
+  10  Bundle Branch Block                         3037
+  11  Artifact                                     260
+  12  Pause                                          0
+
+Device=cpu  Batch=32  Train_windows=22112  Val_windows=3855
+
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm      970      385       73      145       47       13     1410       86
+   Atrial Fibrillation        3       67       31       12       15        7        3        2
+        Atrial Flutter        0        1        4        0        1        0        2        0
+   1st Degree AV Block        2        8        8       38        2        1       12        2
+  2nd Degree AV Block         0        0        0        0        1        0        0        0
+   3rd Degree AV Block        0        0        0        0        1        0        1        0
+   Bundle Branch Block       23       46       48       65       12        4      285       19
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.97      0.31      0.47      3129
+       Atrial Fibrillation       0.13      0.48      0.21       140
+            Atrial Flutter       0.02      0.50      0.05         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.15      0.52      0.23        73
+2nd Degree AV Block Type 1       0.01      1.00      0.03         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.17      0.57      0.26       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.35      3855
+                 macro avg       0.11      0.26      0.09      3855
+              weighted avg       0.82      0.35      0.43      3855
+
+Ep 01/30  train loss=0.6088 acc=0.845  val loss=0.4388 bal_acc=0.260
+  - Saved  bal_acc=0.2598
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     2419       74        7      428        2        1      162       36
+   Atrial Fibrillation        5      106        5       17        2        1        4        0
+        Atrial Flutter        0        1        5        2        0        0        0        0
+   1st Degree AV Block        5       12        1       52        0        1        2        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block      177       38        5      165        0        0      109        8
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.93      0.77      0.84      3129
+       Atrial Fibrillation       0.45      0.76      0.57       140
+            Atrial Flutter       0.22      0.62      0.32         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.08      0.71      0.14        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.39      0.22      0.28       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.70      3855
+                 macro avg       0.16      0.24      0.17      3855
+              weighted avg       0.82      0.70      0.75      3855
+
+Ep 02/30  train loss=0.1513 acc=0.930  val loss=0.2650 bal_acc=0.237
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm      935       91        4      423        4        5     1591       76
+   Atrial Fibrillation        0       80        9       41        3        4        3        0
+        Atrial Flutter        1        1        5        0        0        0        1        0
+   1st Degree AV Block        0        6        0       58        0        1        7        1
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        1        0        1        0        0        0        0
+   Bundle Branch Block       21       37        4      116        3        1      301       19
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.98      0.30      0.46      3129
+       Atrial Fibrillation       0.37      0.57      0.45       140
+            Atrial Flutter       0.23      0.62      0.33         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.09      0.79      0.16        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.16      0.60      0.25       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.36      3855
+                 macro avg       0.14      0.22      0.13      3855
+              weighted avg       0.83      0.36      0.42      3855
+
+Ep 03/30  train loss=0.0995 acc=0.942  val loss=0.2929 bal_acc=0.222
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1420      134        2      370        2        4     1189        8
+   Atrial Fibrillation        0      120        1       14        2        0        2        1
+        Atrial Flutter        0        2        4        2        0        0        0        0
+   1st Degree AV Block        0       11        0       60        0        0        2        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        1        0        1        0        0        0        0
+   Bundle Branch Block       61       73        0      133        0        1      234        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.96      0.45      0.62      3129
+       Atrial Fibrillation       0.35      0.86      0.50       140
+            Atrial Flutter       0.57      0.50      0.53         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.10      0.82      0.18        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.16      0.47      0.24       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.48      3855
+                 macro avg       0.17      0.24      0.16      3855
+              weighted avg       0.82      0.48      0.55      3855
+
+Ep 04/30  train loss=0.0812 acc=0.949  val loss=0.2667 bal_acc=0.238
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1039      248        1      312        1        6     1404      118
+   Atrial Fibrillation        0      122        2       13        1        2        0        0
+        Atrial Flutter        0        5        2        0        0        0        1        0
+   1st Degree AV Block        1       14        1       55        0        0        1        1
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       22      108        3       81        0        1      255       32
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.98      0.33      0.50      3129
+       Atrial Fibrillation       0.24      0.87      0.38       140
+            Atrial Flutter       0.22      0.25      0.24         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.12      0.75      0.21        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.15      0.51      0.24       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.38      3855
+                 macro avg       0.13      0.21      0.12      3855
+              weighted avg       0.83      0.38      0.45      3855
+
+Ep 05/30  train loss=0.0594 acc=0.954  val loss=0.3272 bal_acc=0.209
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm      991       73       16      453        0        2     1558       36
+   Atrial Fibrillation        0      109        3       17        1        3        7        0
+        Atrial Flutter        0        1        5        1        0        0        1        0
+   1st Degree AV Block        1        8        1       58        1        0        4        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       13       36        6      121        0        0      322        4
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.99      0.32      0.48      3129
+       Atrial Fibrillation       0.47      0.78      0.59       140
+            Atrial Flutter       0.16      0.62      0.26         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.09      0.79      0.16        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.17      0.64      0.27       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.39      3855
+                 macro avg       0.14      0.24      0.13      3855
+              weighted avg       0.84      0.39      0.45      3855
+
+Ep 06/30  train loss=0.0619 acc=0.953  val loss=0.2888 bal_acc=0.243
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1058       61       11      305        0        5     1687        2
+   Atrial Fibrillation        1      105       13       12        0        2        7        0
+        Atrial Flutter        0        1        5        0        0        1        1        0
+   1st Degree AV Block        1        7        3       55        0        0        7        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        0        0        1        0        0        1        0
+   Bundle Branch Block       20       44        5       90        0        1      342        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.98      0.34      0.50      3129
+       Atrial Fibrillation       0.48      0.75      0.58       140
+            Atrial Flutter       0.14      0.62      0.22         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.12      0.75      0.21        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.17      0.68      0.27       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.41      3855
+                 macro avg       0.14      0.24      0.14      3855
+              weighted avg       0.84      0.41      0.47      3855
+
+Ep 07/30  train loss=0.0461 acc=0.958  val loss=0.2799 bal_acc=0.242
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1234       82        1      312        0        1     1486       13
+   Atrial Fibrillation        0      126        0        8        0        1        4        1
+        Atrial Flutter        0        3        3        1        0        0        1        0
+   1st Degree AV Block        1        9        0       57        0        0        6        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       27       56        0       67        0        0      349        3
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.98      0.39      0.56      3129
+       Atrial Fibrillation       0.45      0.90      0.60       140
+            Atrial Flutter       0.75      0.38      0.50         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.13      0.78      0.22        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.19      0.70      0.30       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.46      3855
+                 macro avg       0.19      0.24      0.17      3855
+              weighted avg       0.84      0.46      0.52      3855
+
+Ep 08/30  train loss=0.0221 acc=0.967  val loss=0.2897 bal_acc=0.242
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     2059      112        2      281        0        5      659       11
+   Atrial Fibrillation        0      126        1        5        2        2        3        1
+        Atrial Flutter        0        2        5        1        0        0        0        0
+   1st Degree AV Block        0       12        0       53        0        2        6        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       93       71        0       57        1        1      273        6
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.96      0.66      0.78      3129
+       Atrial Fibrillation       0.39      0.90      0.54       140
+            Atrial Flutter       0.62      0.62      0.62         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.13      0.73      0.23        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.29      0.54      0.38       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.65      3855
+                 macro avg       0.18      0.27      0.20      3855
+              weighted avg       0.83      0.65      0.71      3855
+
+Ep 09/30  train loss=0.0360 acc=0.966  val loss=0.2688 bal_acc=0.266
+  - Saved  bal_acc=0.2656
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm      990       63        0      234        0        4     1833        5
+   Atrial Fibrillation        0      116        1       10        2        2        8        1
+        Atrial Flutter        1        4        2        1        0        0        0        0
+   1st Degree AV Block        1       11        0       52        0        0        9        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        1        1        0        0        0        0        0        0
+   Bundle Branch Block       14       42        0       53        0        1      392        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.98      0.32      0.48      3129
+       Atrial Fibrillation       0.49      0.83      0.61       140
+            Atrial Flutter       0.67      0.25      0.36         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.15      0.71      0.25        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.17      0.78      0.29       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.40      3855
+                 macro avg       0.19      0.22      0.15      3855
+              weighted avg       0.84      0.40      0.45      3855
+
+Ep 10/30  train loss=0.0204 acc=0.966  val loss=0.2810 bal_acc=0.222
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     2633       77        3       83        0        2      283       48
+   Atrial Fibrillation        0      131        1        3        0        0        5        0
+        Atrial Flutter        1        1        5        0        0        0        1        0
+   1st Degree AV Block       11       15        0       33        0        0       14        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        1        1        0        0        0        0        0        0
+   Bundle Branch Block      161       57        2       21        0        1      254        6
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.94      0.84      0.89      3129
+       Atrial Fibrillation       0.46      0.94      0.62       140
+            Atrial Flutter       0.45      0.62      0.53         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.24      0.45      0.31        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.46      0.51      0.48       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.79      3855
+                 macro avg       0.20      0.26      0.22      3855
+              weighted avg       0.84      0.79      0.81      3855
+
+Ep 11/30  train loss=0.0186 acc=0.968  val loss=0.2788 bal_acc=0.258
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1192       99        1      170        0        8     1656        3
+   Atrial Fibrillation        0      125        1        8        0        3        2        1
+        Atrial Flutter        1        1        5        1        0        0        0        0
+   1st Degree AV Block        2       10        0       50        0        5        6        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       22       59        1       45        0        0      374        1
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.98      0.38      0.55      3129
+       Atrial Fibrillation       0.42      0.89      0.57       140
+            Atrial Flutter       0.62      0.62      0.62         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.18      0.68      0.29        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.18      0.75      0.29       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.45      3855
+                 macro avg       0.18      0.26      0.18      3855
+              weighted avg       0.84      0.45      0.51      3855
+
+Ep 12/30  train loss=0.0183 acc=0.969  val loss=0.2655 bal_acc=0.256
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1485       58        0      159        0        0     1427        0
+   Atrial Fibrillation        0      121        0        5        1        1       11        1
+        Atrial Flutter        1        2        4        0        0        0        1        0
+   1st Degree AV Block        6       10        0       44        0        0       13        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        1        1        0        0        0        0        0        0
+   Bundle Branch Block       42       33        0       35        0        0      392        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.97      0.47      0.64      3129
+       Atrial Fibrillation       0.54      0.86      0.66       140
+            Atrial Flutter       1.00      0.50      0.67         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.18      0.60      0.28        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.21      0.78      0.33       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.53      3855
+                 macro avg       0.22      0.25      0.20      3855
+              weighted avg       0.84      0.53      0.59      3855
+
+Ep 13/30  train loss=0.0116 acc=0.972  val loss=0.2844 bal_acc=0.248
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1175       51        1      132        0        0     1769        1
+   Atrial Fibrillation        0      131        0        2        0        1        6        0
+        Atrial Flutter        1        2        4        1        0        0        0        0
+   1st Degree AV Block        6       15        0       41        0        0       11        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       18       46        0       34        0        0      404        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.98      0.38      0.54      3129
+       Atrial Fibrillation       0.53      0.94      0.68       140
+            Atrial Flutter       0.80      0.50      0.62         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.20      0.56      0.29        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.18      0.80      0.30       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.46      3855
+                 macro avg       0.21      0.24      0.19      3855
+              weighted avg       0.84      0.46      0.51      3855
+
+Ep 14/30  train loss=0.0101 acc=0.974  val loss=0.3167 bal_acc=0.244
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1275       28        2      122        0        1     1701        0
+   Atrial Fibrillation        0      112        5        5        1        1       15        1
+        Atrial Flutter        1        1        4        0        0        0        2        0
+   1st Degree AV Block        3       11        0       43        0        0       16        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        1        0        0        0        0        1        0
+   Bundle Branch Block       21       34        0       26        0        0      419        2
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.98      0.41      0.58      3129
+       Atrial Fibrillation       0.60      0.80      0.68       140
+            Atrial Flutter       0.36      0.50      0.42         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.22      0.59      0.32        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.19      0.83      0.32       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.48      3855
+                 macro avg       0.18      0.24      0.18      3855
+              weighted avg       0.85      0.48      0.54      3855
+
+Ep 15/30  train loss=0.0102 acc=0.974  val loss=0.3142 bal_acc=0.241
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1431       79        0      129        1        1     1487        1
+   Atrial Fibrillation        0      129        1        1        0        1        8        0
+        Atrial Flutter        0        2        4        1        0        0        1        0
+   1st Degree AV Block        5       15        0       37        0        0       16        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       33       50        0       31        0        0      388        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.97      0.46      0.62      3129
+       Atrial Fibrillation       0.46      0.92      0.62       140
+            Atrial Flutter       0.80      0.50      0.62         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.19      0.51      0.27        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.20      0.77      0.32       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.52      3855
+                 macro avg       0.20      0.24      0.19      3855
+              weighted avg       0.84      0.52      0.58      3855
+
+Ep 16/30  train loss=0.0102 acc=0.974  val loss=0.3261 bal_acc=0.243
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1421       57        0      153        0        1     1496        1
+   Atrial Fibrillation        0      122        0        6        1        1       10        0
+        Atrial Flutter        1        3        3        1        0        0        0        0
+   1st Degree AV Block        4        9        0       45        0        0       15        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       33       45        0       34        0        0      390        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.97      0.45      0.62      3129
+       Atrial Fibrillation       0.51      0.87      0.64       140
+            Atrial Flutter       1.00      0.38      0.55         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.19      0.62      0.29        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.20      0.78      0.32       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.51      3855
+                 macro avg       0.22      0.24      0.19      3855
+              weighted avg       0.84      0.51      0.57      3855
+
+Ep 17/30  train loss=0.0095 acc=0.976  val loss=0.3003 bal_acc=0.238
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1593       28        0      115        1        1     1390        1
+   Atrial Fibrillation        1      115        1        4        2        1       15        1
+        Atrial Flutter        1        1        4        1        0        0        1        0
+   1st Degree AV Block        2       10        0       42        0        0       19        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       48       32        0       27        0        0      395        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.97      0.51      0.67      3129
+       Atrial Fibrillation       0.61      0.82      0.70       140
+            Atrial Flutter       0.80      0.50      0.62         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.22      0.58      0.32        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.22      0.79      0.34       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.56      3855
+                 macro avg       0.22      0.25      0.20      3855
+              weighted avg       0.84      0.56      0.62      3855
+
+Ep 18/30  train loss=0.0074 acc=0.977  val loss=0.3075 bal_acc=0.246
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     2415       34        0      119        0        1      560        0
+   Atrial Fibrillation        0      127        0        1        1        0       10        1
+        Atrial Flutter        1        3        2        1        0        0        1        0
+   1st Degree AV Block        9       11        0       41        0        0       12        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block      123       37        0       28        0        0      314        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.95      0.77      0.85      3129
+       Atrial Fibrillation       0.59      0.91      0.72       140
+            Atrial Flutter       1.00      0.25      0.40         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.22      0.56      0.31        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.35      0.63      0.45       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.75      3855
+                 macro avg       0.24      0.24      0.21      3855
+              weighted avg       0.84      0.75      0.78      3855
+
+Ep 19/30  train loss=0.0071 acc=0.976  val loss=0.3246 bal_acc=0.240
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1750       27        0      100        0        1     1251        0
+   Atrial Fibrillation        2      120        2        2        1        0       12        1
+        Atrial Flutter        1        3        2        0        0        0        2        0
+   1st Degree AV Block        5       10        0       41        0        0       17        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       55       30        0       23        0        0      394        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.97      0.56      0.71      3129
+       Atrial Fibrillation       0.62      0.86      0.72       140
+            Atrial Flutter       0.50      0.25      0.33         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.25      0.56      0.34        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.24      0.78      0.36       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.60      3855
+                 macro avg       0.20      0.23      0.19      3855
+              weighted avg       0.84      0.60      0.66      3855
+
+Ep 20/30  train loss=0.0060 acc=0.978  val loss=0.3375 bal_acc=0.232
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1395       39        0       92        0        0     1602        1
+   Atrial Fibrillation        1      121        0        2        1        1       13        1
+        Atrial Flutter        1        3        3        0        0        0        1        0
+   1st Degree AV Block        4       10        0       37        0        0       22        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       39       34        0       22        0        0      407        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.97      0.45      0.61      3129
+       Atrial Fibrillation       0.58      0.86      0.69       140
+            Atrial Flutter       1.00      0.38      0.55         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.24      0.51      0.33        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.20      0.81      0.32       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.51      3855
+                 macro avg       0.23      0.23      0.19      3855
+              weighted avg       0.84      0.51      0.57      3855
+
+Ep 21/30  train loss=0.0058 acc=0.977  val loss=0.3575 bal_acc=0.231
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1881       37        1      123        0        1     1085        1
+   Atrial Fibrillation        0      116        0        5        2        1       15        1
+        Atrial Flutter        1        2        4        0        0        0        1        0
+   1st Degree AV Block       10       11        0       39        0        0       13        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       79       34        0       31        0        0      358        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.95      0.60      0.74      3129
+       Atrial Fibrillation       0.57      0.83      0.68       140
+            Atrial Flutter       0.80      0.50      0.62         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.20      0.53      0.29        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.24      0.71      0.36       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.62      3855
+                 macro avg       0.21      0.24      0.21      3855
+              weighted avg       0.83      0.62      0.68      3855
+
+Ep 22/30  train loss=0.0061 acc=0.976  val loss=0.3240 bal_acc=0.244
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1381       29        0       75        0        0     1644        0
+   Atrial Fibrillation        1      114        2        5        1        1       15        1
+        Atrial Flutter        1        2        4        0        0        0        1        0
+   1st Degree AV Block        6       10        0       37        0        0       20        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       41       31        0       17        0        0      413        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.97      0.44      0.61      3129
+       Atrial Fibrillation       0.60      0.81      0.69       140
+            Atrial Flutter       0.67      0.50      0.57         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.28      0.51      0.36        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.20      0.82      0.32       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.51      3855
+                 macro avg       0.21      0.24      0.20      3855
+              weighted avg       0.84      0.51      0.57      3855
+
+Ep 23/30  train loss=0.0059 acc=0.976  val loss=0.3604 bal_acc=0.237
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1355       23        0       44        0        0     1707        0
+   Atrial Fibrillation        2      112        2        1        1        1       20        1
+        Atrial Flutter        1        2        4        0        0        0        1        0
+   1st Degree AV Block        8       10        0       27        0        0       28        0
+  2nd Degree AV Block         0        0        0        0        0        0        1        0
+   3rd Degree AV Block        0        1        0        0        0        0        1        0
+   Bundle Branch Block       40       22        0       10        0        0      430        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.96      0.43      0.60      3129
+       Atrial Fibrillation       0.66      0.80      0.72       140
+            Atrial Flutter       0.67      0.50      0.57         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.33      0.37      0.35        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.20      0.86      0.32       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.50      3855
+                 macro avg       0.22      0.23      0.20      3855
+              weighted avg       0.84      0.50      0.56      3855
+
+Ep 24/30  train loss=0.0051 acc=0.979  val loss=0.3952 bal_acc=0.228
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1865       31        0       85        0        1     1146        1
+   Atrial Fibrillation        0      120        2        2        1        1       13        1
+        Atrial Flutter        1        3        3        0        0        0        1        0
+   1st Degree AV Block        9        9        0       37        0        0       18        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        1        0        0        0        0        1        0
+   Bundle Branch Block       70       31        0       23        0        0      378        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.96      0.60      0.74      3129
+       Atrial Fibrillation       0.61      0.86      0.71       140
+            Atrial Flutter       0.60      0.38      0.46         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.25      0.51      0.34        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.24      0.75      0.37       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.62      3855
+                 macro avg       0.21      0.24      0.20      3855
+              weighted avg       0.84      0.62      0.68      3855
+
+Ep 25/30  train loss=0.0048 acc=0.978  val loss=0.3660 bal_acc=0.238
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1629       33        0       81        0        1     1385        0
+   Atrial Fibrillation        0      121        1        2        1        1       13        1
+        Atrial Flutter        1        2        4        0        0        0        1        0
+   1st Degree AV Block        9       10        0       34        0        0       20        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       50       36        0       21        0        0      395        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.96      0.52      0.68      3129
+       Atrial Fibrillation       0.59      0.86      0.70       140
+            Atrial Flutter       0.80      0.50      0.62         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.25      0.47      0.32        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.22      0.79      0.34       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.57      3855
+                 macro avg       0.22      0.24      0.20      3855
+              weighted avg       0.84      0.57      0.63      3855
+
+Ep 26/30  train loss=0.0143 acc=0.977  val loss=0.3649 bal_acc=0.241
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1908       30        0       82        0        1     1108        0
+   Atrial Fibrillation        0      120        2        4        1        1       11        1
+        Atrial Flutter        1        2        4        0        0        0        1        0
+   1st Degree AV Block        9       10        0       36        0        0       18        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       76       35        0       20        0        0      371        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.96      0.61      0.74      3129
+       Atrial Fibrillation       0.60      0.86      0.71       140
+            Atrial Flutter       0.67      0.50      0.57         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.25      0.49      0.33        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.25      0.74      0.37       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.63      3855
+                 macro avg       0.21      0.25      0.21      3855
+              weighted avg       0.84      0.63      0.69      3855
+
+Ep 27/30  train loss=0.0052 acc=0.979  val loss=0.3669 bal_acc=0.246
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1822       26        0       71        0        1     1209        0
+   Atrial Fibrillation        1      115        2        4        2        1       14        1
+        Atrial Flutter        1        2        4        0        0        0        1        0
+   1st Degree AV Block       10        8        0       36        0        1       18        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       70       29        0       20        0        0      383        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.96      0.58      0.72      3129
+       Atrial Fibrillation       0.63      0.82      0.71       140
+            Atrial Flutter       0.67      0.50      0.57         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.27      0.49      0.35        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.24      0.76      0.36       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.61      3855
+                 macro avg       0.21      0.24      0.21      3855
+              weighted avg       0.84      0.61      0.67      3855
+
+Ep 28/30  train loss=0.0047 acc=0.979  val loss=0.3648 bal_acc=0.243
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1742       26        0       71        0        1     1289        0
+   Atrial Fibrillation        1      117        2        4        1        1       13        1
+        Atrial Flutter        1        2        4        0        0        0        1        0
+   1st Degree AV Block        9       11        0       33        0        0       20        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       54       30        1       18        0        0      399        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.96      0.56      0.71      3129
+       Atrial Fibrillation       0.62      0.84      0.71       140
+            Atrial Flutter       0.57      0.50      0.53         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.26      0.45      0.33        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.23      0.79      0.36       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.60      3855
+                 macro avg       0.20      0.24      0.20      3855
+              weighted avg       0.84      0.60      0.65      3855
+
+Ep 29/30  train loss=0.0046 acc=0.979  val loss=0.3748 bal_acc=0.241
+
+  Confusion Matrix (rows=true, cols=pred):
+                       Sinus Rh Atrial F Atrial F 1st Degr 2nd Degr 3rd Degr Bundle B Artifact
+          Sinus Rhythm     1743       26        0       64        0        1     1295        0
+   Atrial Fibrillation        1      116        2        2        2        1       15        1
+        Atrial Flutter        1        2        4        0        0        0        1        0
+   1st Degree AV Block       11       10        0       31        0        0       21        0
+  2nd Degree AV Block         0        1        0        0        0        0        0        0
+   3rd Degree AV Block        0        2        0        0        0        0        0        0
+   Bundle Branch Block       61       27        1       15        0        0      398        0
+              Artifact        0        0        0        0        0        0        0        0
+
+                            precision    recall  f1-score   support
+
+              Sinus Rhythm       0.96      0.56      0.70      3129
+       Atrial Fibrillation       0.63      0.83      0.72       140
+            Atrial Flutter       0.57      0.50      0.53         8
+         Junctional Rhythm       0.00      0.00      0.00         0
+    Idioventricular Rhythm       0.00      0.00      0.00         0
+  Ventricular Fibrillation       0.00      0.00      0.00         0
+       1st Degree AV Block       0.28      0.42      0.34        73
+2nd Degree AV Block Type 1       0.00      0.00      0.00         1
+2nd Degree AV Block Type 2       0.00      0.00      0.00         0
+       3rd Degree AV Block       0.00      0.00      0.00         2
+       Bundle Branch Block       0.23      0.79      0.36       502
+                  Artifact       0.00      0.00      0.00         0
+                     Pause       0.00      0.00      0.00         0
+
+                  accuracy                           0.59      3855
+                 macro avg       0.21      0.24      0.20      3855
+              weighted avg       0.84      0.59      0.65      3855
+
+Ep 30/30  train loss=0.0038 acc=0.979  val loss=0.3876 bal_acc=0.239
+
+[DONE] Best balanced acc: 0.2656  |  Checkpoint: C:\Users\admin\Documents\porject\Project_Submission_Clean\models_training\outputs\checkpoints\best_model_rhythm.pth

@@ -1,0 +1,33 @@
+
+Session started: 2026-03-11 09:17:33
+task=ectopy  mode=initial  epochs=30  batch=32  lr=0.0005
+
+=================================================================
+  INITIAL TRAINING  |  task=ECTOPY  epochs=30
+=================================================================
+
+[Dataset] task=ectopy  filter=all
+[Dataset] Fetching segments from DB...
+[Dataset] Fetched 30158 segments
+[Dataset] 10958 windows extracted
+          skipped: null=0 short=0 no_label=0
+          sources: {'cardiologist': 38, 'imported': 10920}
+[Split] 863 train recordings -> 10710 windows  |  153 val recordings -> 248 windows
+
+Class distribution (train windows):
+  00  None                                           0
+  01  PVC                                         7806
+  02  PAC                                         2904
+  03  Run                                            0
+
+Device=cpu  Batch=32  Train_windows=10710  Val_windows=248
+
+Ep 01/30  train loss=0.0299 acc=0.898  val loss=0.0280 bal_acc=0.447
+  - Saved  bal_acc=0.4467
+Ep 02/30  train loss=0.0182 acc=0.944  val loss=0.0568 bal_acc=0.402
+Ep 03/30  train loss=0.0166 acc=0.951  val loss=0.0258 bal_acc=0.449
+  - Saved  bal_acc=0.4491
+Ep 04/30  train loss=0.0144 acc=0.955  val loss=0.0412 bal_acc=0.428
+Ep 05/30  train loss=0.0122 acc=0.964  val loss=0.0307 bal_acc=0.454
+  - Saved  bal_acc=0.4536
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         

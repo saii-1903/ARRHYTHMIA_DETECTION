@@ -1,0 +1,59 @@
+
+Session started: 2026-03-11 15:17:01
+task=ectopy  mode=initial  epochs=30  batch=32  lr=0.0005
+
+=================================================================
+  INITIAL TRAINING  |  task=ECTOPY  epochs=30
+=================================================================
+
+[Dataset] task=ectopy  filter=all
+[Dataset] Fetching segments from DB...
+[Dataset] Fetched 30158 segments
+[Dataset] 10958 windows extracted
+          skipped: null=0 short=0 no_label=0
+          sources: {'cardiologist': 38, 'imported': 10920}
+[Split] 863 train recordings -> 9168 windows  |  153 val recordings -> 1790 windows
+
+Class distribution (train windows):
+  00  None                                           0
+  01  PVC                                         6992
+  02  PAC                                         2176
+  03  Run                                            0
+
+Device=cpu  Batch=32  Train_windows=9168  Val_windows=1790
+
+Ep 01/30  train loss=0.0315 acc=0.894  val loss=0.0407 bal_acc=0.433
+  - Saved  bal_acc=0.4328
+Ep 02/30  train loss=0.0184 acc=0.938  val loss=0.0324 bal_acc=0.462
+  - Saved  bal_acc=0.4623
+Ep 03/30  train loss=0.0164 acc=0.949  val loss=0.0469 bal_acc=0.446
+Ep 04/30  train loss=0.0143 acc=0.956  val loss=0.0466 bal_acc=0.451
+Ep 05/30  train loss=0.0137 acc=0.958  val loss=0.0494 bal_acc=0.435
+Ep 06/30  train loss=0.0103 acc=0.970  val loss=0.0415 bal_acc=0.452
+Ep 07/30  train loss=0.0101 acc=0.971  val loss=0.0420 bal_acc=0.463
+  - Saved  bal_acc=0.4632
+Ep 08/30  train loss=0.0064 acc=0.980  val loss=0.0794 bal_acc=0.458
+Ep 09/30  train loss=0.0060 acc=0.982  val loss=0.0699 bal_acc=0.459
+Ep 10/30  train loss=0.0055 acc=0.981  val loss=0.1656 bal_acc=0.455
+Ep 11/30  train loss=0.0047 acc=0.984  val loss=0.1274 bal_acc=0.459
+Ep 12/30  train loss=0.0033 acc=0.988  val loss=0.2159 bal_acc=0.456
+Ep 13/30  train loss=0.0024 acc=0.992  val loss=0.2298 bal_acc=0.458
+Ep 14/30  train loss=0.0020 acc=0.993  val loss=0.2299 bal_acc=0.455
+Ep 15/30  train loss=0.0018 acc=0.995  val loss=0.2447 bal_acc=0.459
+Ep 16/30  train loss=0.0021 acc=0.994  val loss=0.2758 bal_acc=0.455
+Ep 17/30  train loss=0.0018 acc=0.996  val loss=0.2316 bal_acc=0.455
+Ep 18/30  train loss=0.0010 acc=0.997  val loss=0.2653 bal_acc=0.454
+Ep 19/30  train loss=0.0010 acc=0.997  val loss=0.2367 bal_acc=0.454
+Ep 20/30  train loss=0.0009 acc=0.997  val loss=0.2728 bal_acc=0.453
+Ep 21/30  train loss=0.0008 acc=0.997  val loss=0.2838 bal_acc=0.454
+Ep 22/30  train loss=0.0005 acc=0.999  val loss=0.3023 bal_acc=0.454
+Ep 23/30  train loss=0.0008 acc=0.998  val loss=0.2607 bal_acc=0.457
+Ep 24/30  train loss=0.0005 acc=0.999  val loss=0.2887 bal_acc=0.455
+Ep 25/30  train loss=0.0006 acc=0.998  val loss=0.2917 bal_acc=0.454
+Ep 26/30  train loss=0.0007 acc=0.998  val loss=0.2481 bal_acc=0.458
+Ep 27/30  train loss=0.0004 acc=0.999  val loss=0.2803 bal_acc=0.455
+Ep 28/30  train loss=0.0005 acc=0.999  val loss=0.2634 bal_acc=0.457
+Ep 29/30  train loss=0.0004 acc=0.998  val loss=0.2644 bal_acc=0.457
+Ep 30/30  train loss=0.0004 acc=0.999  val loss=0.2601 bal_acc=0.456
+
+[DONE] Best balanced acc: 0.4632  |  Checkpoint: C:\Users\admin\Documents\porject\Project_Submission_Clean\models_training\outputs\checkpoints\best_model_ectopy.pth

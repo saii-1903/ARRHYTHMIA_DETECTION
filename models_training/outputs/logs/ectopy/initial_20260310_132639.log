@@ -1,0 +1,10 @@
+
+Session started: 2026-03-10 13:26:39
+task=ectopy  mode=initial  epochs=1  batch=32  lr=0.0005
+
+=================================================================
+  INITIAL TRAINING  |  task=ECTOPY  epochs=1
+=================================================================
+
+[Dataset] task=ectopy  filter=all
+[Dataset] Fetching segments from DB...
